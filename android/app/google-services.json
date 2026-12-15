@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "467093458582",
+    "firebase_url": "https://luxora-116ce-default-rtdb.firebaseio.com",
+    "project_id": "luxora-116ce",
+    "storage_bucket": "luxora-116ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:467093458582:android:0b34192172457c626e3cb7",
+        "android_client_info": {
+          "package_name": "com.example.luxora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbwngI4n1G0jTTvxbpRaFd_aELmIoKEgI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:467093458582:android:3b582c7f507e10d46e3cb7",
+        "android_client_info": {
+          "package_name": "com.example.luxoraadminapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbwngI4n1G0jTTvxbpRaFd_aELmIoKEgI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
