@@ -253,7 +253,7 @@ class _TopBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: 72,
+      height: 120,
       padding: const EdgeInsets.symmetric(horizontal: 22),
       decoration: const BoxDecoration(color: kBg),
       child: Row(children: [

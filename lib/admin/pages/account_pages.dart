@@ -91,24 +91,7 @@ class _AdminProfilePageState extends State<AdminProfilePage> {
                 ),
                 if (_editing) ...[
                   const SizedBox(height: 16),
-                  AdminCard(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      const Text('Profile photo', style: TextStyle(fontWeight: FontWeight.w800)),
-                      const SizedBox(height: 12),
-                      Row(children: [
-                        for (final a in [-1, 0, 1, 2, 3])
-                          GestureDetector(
-                            onTap: () => setState(() => _avatar = a),
-                            child: Container(
-                              margin: const EdgeInsets.only(right: 10),
-                              padding: const EdgeInsets.all(3),
-                              decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: a == _avatar ? Colors.black : Colors.transparent, width: 2)),
-                              child: Avatar(store.adminName, size: 48, image: a),
-                            ),
-                          ),
-                      ]),
-                    ]),
-                  ),
+              
                 ],
                 const SizedBox(height: 16),
                 AdminCard(

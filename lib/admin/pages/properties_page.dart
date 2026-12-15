@@ -292,33 +292,56 @@ class _PropertyFormPageState extends State<PropertyFormPage> {
                     const SizedBox(height: 4),
                     const Text('Upload a photo – it is stored on Cloudinary', style: TextStyle(color: kMuted, fontSize: 13)),
                     const SizedBox(height: 14),
-                    Row(children: [
-                      Container(
-                        width: 160,
-                        height: 100,
-                        clipBehavior: Clip.antiAlias,
-                        decoration: BoxDecoration(color: kBg, borderRadius: BorderRadius.circular(18), border: Border.all(color: kLine)),
-                        child: _uploading
-                            ? const Center(child: CircularProgressIndicator(strokeWidth: 2.4, color: Colors.black))
-                            : _image.isEmpty
-                                ? const Icon(Icons.image_outlined, size: 34, color: kMuted)
-                                : adminImage(_image),
-                      ),
-                      const SizedBox(width: 14),
-                      OutlinedButton.icon(
-                        onPressed: _uploading ? null : _pickPhoto,
-                        icon: const Icon(Icons.upload_outlined, size: 18),
-                        label: Text(_image.isEmpty ? 'Upload photo' : 'Change photo'),
-                        style: OutlinedButton.styleFrom(
-                          foregroundColor: kInk,
-                          side: const BorderSide(color: kLine),
-                          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
-                          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
-                          textStyle: const TextStyle(fontWeight: FontWeight.w700),
-                        ),
-                      ),
+                    Row(
+  children: [
+    Container(
+      width: 160,
+      height: 100,
+      clipBehavior: Clip.antiAlias,
+      decoration: BoxDecoration(
+        color: kBg,
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: kLine),
+      ),
+      child: _uploading
+          ? const Center(
+              child: CircularProgressIndicator(
+                strokeWidth: 2.4,
+                color: Colors.black,
+              ),
+            )
+          : _image.isEmpty
+              ? const Icon(Icons.image_outlined,
+                  size: 34, color: kMuted)
+              : adminImage(_image),
+    ),
+
+    const SizedBox(width: 14),
+
+    Expanded(
+      child: OutlinedButton.icon(
+        onPressed: _uploading ? null : _pickPhoto,
+        icon: const Icon(Icons.upload_outlined),
+        label: Text(
+          _image.isEmpty
+              ? 'Upload photo'
+              : 'Change photo',
+          overflow: TextOverflow.ellipsis,
+        ),
+        style: OutlinedButton.styleFrom(
+          foregroundColor: kInk,
+          side: const BorderSide(color: kLine),
+          padding: const EdgeInsets.symmetric(
+              horizontal: 18, vertical: 14),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(14),
+          ),
+        ),
+      ),
+    ),
+  ],
+)
                     ]),
-                  ]),
                 ),
                 const SizedBox(height: 16),
                 AdminCard(
@@ -337,13 +360,26 @@ class _PropertyFormPageState extends State<PropertyFormPage> {
                     Row(children: [
                       Expanded(child: TextFormField(controller: _price, keyboardType: TextInputType.number, inputFormatters: [FilteringTextInputFormatter.digitsOnly], decoration: fieldDec('Price (\$)', icon: Icons.attach_money), validator: _num)),
                       const SizedBox(width: 14),
-                      Expanded(
+                      Flexible(
                         child: DropdownButtonFormField<PStatus>(
-                          value: _status,
-                          decoration: fieldDec('Status', icon: Icons.flag_outlined),
-                          items: [for (final s in PStatus.values) DropdownMenuItem(value: s, child: Text(s.label))],
-                          onChanged: (v) => setState(() => _status = v ?? _status),
-                        ),
+  isExpanded: true,
+  value: _status,
+  decoration: fieldDec(
+    'Status',
+    icon: Icons.flag_outlined,
+  ),
+  items: [
+    for (final s in PStatus.values)
+      DropdownMenuItem(
+        value: s,
+        child: Text(
+          s.label,
+          overflow: TextOverflow.ellipsis,
+        ),
+      ),
+  ],
+  onChanged: (v) => setState(() => _status = v ?? _status),
+),
                       ),
                     ]),
                     const SizedBox(height: 14),
