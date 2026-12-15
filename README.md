@@ -253,4 +253,4 @@ keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -sto
 
 ---
 
-Made by: **Salwa Akmabruk Mansour **   | Supervisor: **Dr.Nasrin alshgi**
+Made by: **Salwa Akmabruk Mansour **   | Supervisor: **Dr.Nesrin alshgi**
