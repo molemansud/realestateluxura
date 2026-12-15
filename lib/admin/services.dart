@@ -23,8 +23,8 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:crypto/crypto.dart';
 import 'package:http/http.dart' as http;
 
-import '../admin/core.dart';
-import '../admin/models.dart';
+import '../admin/brain.dart';
+import '../admin/classes.dart';
 
 // ---- CLOUDINARY SETTINGS (fill in yours) -------------------------------------
 // Create an UNSIGNED upload preset in Cloudinary > Settings > Upload.

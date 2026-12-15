@@ -12,8 +12,8 @@ import 'dart:typed_data';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/foundation.dart';
 
-import 'core.dart';
-import 'models.dart';
+import 'brain.dart';
+import 'classes.dart';
 import 'services.dart';
 
 class AdminStore extends ChangeNotifier {

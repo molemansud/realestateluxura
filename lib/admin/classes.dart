@@ -7,7 +7,7 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 
-import '../admin/core.dart';
+import '../admin/brain.dart';
 
 DateTime _time(dynamic v) => v is Timestamp ? v.toDate() : DateTime.now();
 

@@ -5,8 +5,8 @@
 
 import 'package:flutter/material.dart';
 
-import '../core.dart';
-import '../models.dart';
+import '../brain.dart';
+import '../classes.dart';
 import '../store.dart';
 
 class BookingsPage extends StatefulWidget {

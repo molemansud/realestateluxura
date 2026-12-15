@@ -5,7 +5,7 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 
-import '/admin/core.dart';
+import '/admin/brain.dart';
 import '/admin/shell.dart';
 import '/admin/store.dart';
 import '/admin/dev/demo_seeder.dart'; // DEMO ONLY – remove before release

@@ -7,8 +7,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
-import '../core.dart';
-import '../models.dart';
+import '../brain.dart';
+import '../classes.dart';
 import '../store.dart';
 
 /// Runs a 0 -> 1 animation once and gives the value to [builder].

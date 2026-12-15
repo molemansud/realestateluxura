@@ -9,8 +9,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:image_picker/image_picker.dart';
 
-import '../core.dart';
-import '../models.dart';
+import '../brain.dart';
+import '../classes.dart';
 import '../store.dart';
 
 class PropertiesPage extends StatefulWidget {

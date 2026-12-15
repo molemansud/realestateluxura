@@ -6,7 +6,7 @@ import 'package:flutter/material.dart';
 
 import 'pages/bookings_page.dart';
 import 'pages/account_pages.dart';
-import 'core.dart';
+import 'brain.dart';
 import 'pages/customers_page.dart';
 import 'pages/dashboard_page.dart';
 import 'pages/properties_page.dart';
